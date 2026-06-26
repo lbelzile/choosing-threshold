@@ -2,7 +2,7 @@
 
 This online repository contains the code for reproducing the results in Belzile and Davison (2026).
 
-- The `Padova_exceedances.RData` contains the Padova data (daily cumulated rainfall amounts abov 0.02mm) for July-September during the period 1878 to 2016. 
+The `Padova_exceedances.RData` contains the Padova data (daily cumulated rainfall amounts abov 0.02mm) for July-September during the period 1878 to 2016. 
 
 The folder *applications* contains the code to generate the figures and tables for the application to the Padova data.
 
@@ -23,5 +23,5 @@ The folder *simulations* contains the code used for the simulation studies, inde
 - `postprocess*.R`: takes the output from the cluster and format them into tables
 - `results*.R`: generates all tables and figures in the supplementary material pertaining to the simulation studies.
 
-
+All simulations were run on the LACED clusters at HEC Montreal, using **R** version 4.2.1 along with packages `simsalapar` (1.0-13), `mev` (2.2), `tea` (1.1), `threshr` (1.0.8), `actuar` (3.3-7) and `longevity` (1.3) as well as some utilities from the unpublished [`threshold` package](https://github.com/lbelzile/threshold/).
 
